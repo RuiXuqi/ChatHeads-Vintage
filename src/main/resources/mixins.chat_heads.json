@@ -1,0 +1,16 @@
+{
+	"package": "dzwdz.chat_heads.mixin",
+	"required": true,
+	"refmap": "mixins.chat_heads.refmap.json",
+	"target": "@env(DEFAULT)",
+	"minVersion": "0.8.5",
+	"compatibilityLevel": "JAVA_8",
+	"mixins": [],
+	"server": [],
+	"client": [
+      "ChatLineMixin",
+      "GuiChatMixin",
+      "GuiNewChatMixin",
+      "MinecraftMixin"
+    ]
+}

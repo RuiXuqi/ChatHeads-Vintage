@@ -1,20 +1,10 @@
 package dzwdz.chat_heads;
 
-import net.minecraft.client.gui.ChatLine;
-import net.minecraft.client.network.play.NetworkPlayerInfo;
+import net.minecraft.client.network.NetworkPlayerInfo;
 import net.minecraftforge.fml.common.Mod;
 
-@Mod("chat_heads")
+@Mod(modid = Tags.MOD_ID, name = Tags.MOD_NAME, version = Tags.VERSION, clientSideOnly = true, acceptableRemoteVersions = "*", dependencies = "required-after:mixinbooter@[8.0,)")
 public class ChatHeads {
     public static NetworkPlayerInfo lastSender;
-    public static ChatLine<?> lastGuiMessage;
-
-    public static int lastY = 0;
-    public static float lastOpacity = 0;
-
     public static final int CHAT_OFFSET = 10;
-
-    public ChatHeads() {
-
-    }
 }
